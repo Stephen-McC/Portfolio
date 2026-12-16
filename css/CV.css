@@ -139,7 +139,7 @@ section.CV-section .CV-item .CV-date {
 
 @media (min-width: 768px) {
   section.CV-section {
-    min-height: 100vh;
+    min-height: 50vh;
   }
   section.CV-section .CV-item .CV-date {
     min-width: 18rem;
